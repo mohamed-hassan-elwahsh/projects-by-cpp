@@ -1,0 +1,48 @@
+# depslib dependency file v1.0
+1681874738 source:d:\code bloxe\c++_project\address.cpp
+	"Address.h"
+
+1682004438 d:\code bloxe\c++_project\address.h
+	<iostream>
+	<string>
+
+1681825214 source:d:\code bloxe\c++_project\contacts.cpp
+	"contacts.h"
+	"user.h"
+	<iostream>
+
+1682004438 d:\code bloxe\c++_project\contacts.h
+	"user.h"
+
+1682004438 d:\code bloxe\c++_project\user.h
+	<iostream>
+	<string>
+	"Email.h"
+	"Phone.h"
+	"Address.h"
+
+1682004438 d:\code bloxe\c++_project\email.h
+	<iostream>
+	<string>
+
+1681874670 d:\code bloxe\c++_project\phone.h
+	<iostream>
+	<string>
+
+1681825975 source:d:\code bloxe\c++_project\email.cpp
+	"Email.h"
+
+1681874170 source:d:\code bloxe\c++_project\phone.cpp
+	"Phone.h"
+	<string>
+	<iostream>
+
+1681874839 source:d:\code bloxe\c++_project\user.cpp
+	"user.h"
+	<ctime>
+	"Email.h"
+	"Phone.h"
+	"Address.h"
+	<iostream>
+	<string>
+

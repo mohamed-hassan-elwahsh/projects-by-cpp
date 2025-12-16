@@ -1,0 +1,12 @@
+﻿  Car Rental System.cpp
+  Car.cpp
+  Customer.cpp
+  Date.cpp
+  Invoice.cpp
+  RentalSystem.cpp
+  Reservation.cpp
+  Generating Code...
+C:\Users\shark\source\repos\Car Rental System\Car Rental System\Date.cpp(56): warning C4717: 'Date::operator>': recursive on all control paths, function will cause runtime stack overflow
+C:\Users\shark\source\repos\Car Rental System\Car Rental System\Date.cpp(46): warning C4717: 'Date::operator<': recursive on all control paths, function will cause runtime stack overflow
+C:\Users\shark\source\repos\Car Rental System\Car Rental System\Date.cpp(51): warning C4717: 'Date::operator==': recursive on all control paths, function will cause runtime stack overflow
+  Car Rental System.vcxproj -> C:\Users\shark\source\repos\Car Rental System\x64\Debug\Car Rental System.exe

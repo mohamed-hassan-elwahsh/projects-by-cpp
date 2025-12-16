@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1698409531 source:d:\programing\programs of tasks\codeblocks projects\the project\main.cpp
+	<iostream>
+	<string>
+	<vector>
+	<algorithm>
+

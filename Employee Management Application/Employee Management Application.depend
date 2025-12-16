@@ -1,0 +1,95 @@
+# depslib dependency file v1.0
+1652146344 source:c:\c++\employee management application\main.cpp
+	<iostream>
+	"Budget.h"
+	"CommissionEmployee.h"
+	"Department.h"
+	"Employee.h"
+	"ExecutiveEmployee.h"
+	"HourlyEmployee.h"
+	"Project.h"
+	"SalariedEmployee.h"
+	"Staff.h"
+	"StaffMember.h"
+	"Volunteer.h"
+
+1652143100 source:c:\c++\employee management application\src\budget.cpp
+	"Budget.h"
+	<iostream>
+
+1652142953 c:\c++\employee management application\include\budget.h
+	<iostream>
+
+1652129673 source:c:\c++\employee management application\src\commissionemployee.cpp
+	"CommissionEmployee.h"
+
+1652129596 c:\c++\employee management application\include\commissionemployee.h
+	<iostream>
+	<Employee.h>
+
+1652129579 c:\c++\employee management application\include\employee.h
+	<iostream>
+	<StaffMember.h>
+
+1652146551 c:\c++\employee management application\include\staffmember.h
+	<iostream>
+	<Department.h>
+
+1652146315 c:\c++\employee management application\include\department.h
+	<iostream>
+
+1652146315 source:c:\c++\employee management application\src\department.cpp
+	"Department.h"
+
+1652129618 source:c:\c++\employee management application\src\employee.cpp
+	"Employee.h"
+
+1652129637 source:c:\c++\employee management application\src\hourlyemployee.cpp
+	"HourlyEmployee.h"
+
+1652129592 c:\c++\employee management application\include\hourlyemployee.h
+	<iostream>
+	<Employee.h>
+
+1652145530 source:c:\c++\employee management application\src\staff.cpp
+	"Staff.h"
+
+1652145446 c:\c++\employee management application\include\staff.h
+	<StaffMember.h>
+	<iostream>
+
+1652146466 source:c:\c++\employee management application\src\staffmember.cpp
+	"StaffMember.h"
+	<iostream>
+
+1652145789 source:c:\c++\employee management application\src\volunteer.cpp
+	"Volunteer.h"
+
+1652145703 c:\c++\employee management application\include\volunteer.h
+	<iostream>
+	<StaffMember.h>
+
+1652145842 source:c:\c++\employee management application\src\executiveemployee.cpp
+	"ExecutiveEmployee.h"
+
+1652184255 c:\c++\employee management application\include\executiveemployee.h
+	<iostream>
+	<SalariedEmployee.h>
+
+1652146083 c:\c++\employee management application\include\salariedemployee.h
+	<iostream>
+	<Employee.h>
+
+1652146060 source:c:\c++\employee management application\src\salariedemployee.cpp
+	"SalariedEmployee.h"
+
+1652146143 source:c:\c++\employee management application\src\project.cpp
+	"Project.h"
+	"Employee.h"
+	"Budget.h"
+
+1652145744 c:\c++\employee management application\include\project.h
+	<iostream>
+	"Employee.h"
+	"Budget.h"
+

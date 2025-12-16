@@ -1,0 +1,72 @@
+# depslib dependency file v1.0
+1682802612 source:g:\c++\project2\src\commissionemployee.cpp
+	"CommissionEmployee.h"
+
+1682802627 g:\c++\project2\include\commissionemployee.h
+	"Employee.h"
+
+1682802763 g:\c++\project2\include\employee.h
+	<bits/stdc++.h>
+	"Benefit.h"
+
+1682802740 source:g:\c++\project2\src\employee.cpp
+	"Employee.h"
+
+1682803012 g:\c++\project2\include\department.h
+	"Employee.h"
+
+1682802855 source:g:\c++\project2\src\hourlyemployee.cpp
+	"HourlyEmployee.h"
+
+1682802875 g:\c++\project2\include\hourlyemployee.h
+	<bits/stdc++.h>
+	"Employee.h"
+
+1682802903 source:g:\c++\project2\src\hrsystem.cpp
+	"HRSystem.h"
+	"HourlyEmployee.h"
+	"ManagerEmployee.h"
+	"SalariedEmployee.h"
+	"CommissionEmployee.h"
+
+1682802921 g:\c++\project2\include\hrsystem.h
+	"Employee.h"
+	"Department.h"
+
+1682802989 g:\c++\project2\include\salariedemployee.h
+	"Employee.h"
+
+1682802958 g:\c++\project2\include\manageremployee.h
+	"SalariedEmployee.h"
+
+1682802942 source:g:\c++\project2\src\manageremployee.cpp
+	"ManagerEmployee.h"
+
+1682802972 source:g:\c++\project2\src\salariedemployee.cpp
+	"SalariedEmployee.h"
+
+1682711741 source:g:\c++\project2\main.cpp
+	<bits/stdc++.h>
+	"HRSystem.h"
+
+1682802695 source:g:\c++\project2\src\department.cpp
+	"Department.h"
+
+1682802590 g:\c++\project2\include\benefit.h
+	<bits/stdc++.h>
+
+1682802571 source:g:\c++\project2\src\benefit.cpp
+	"Benefit.h"
+
+1682802654 source:g:\c++\project2\src\dentalbenefit.cpp
+	"DentalBenefit.h"
+
+1682802672 g:\c++\project2\include\dentalbenefit.h
+	"Benefit.h"
+
+1682802800 source:g:\c++\project2\src\healthbenefit.cpp
+	"HealthBenefit.h"
+
+1682803047 g:\c++\project2\include\healthbenefit.h
+	"Benefit.h"
+
